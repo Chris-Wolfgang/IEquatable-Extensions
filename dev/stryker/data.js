@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795357104314,
+  "lastUpdate": 1795933167677,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEquatable-Extensions",
   "entries": {
     "Mutation score": [
@@ -210,6 +210,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/d354c9a3831f93fd8064dda7a47336a0eff7c24b"
         },
         "date": 1795357101368,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEquatable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2f7d1a4deebc8c248772f14e6223a1d5c458bb5a",
+          "message": "chore(deps): Microsoft.NET.Test.Sdk 18.12.0 on net8.0+ only (supersedes #881) (#885)\n\n* chore(deps): bump dotnet tools and analyzers (protected files)\n\nTakes the .config/dotnet-tools.json and Directory.Build.props bumps from the\nDependabot dotnet-dependencies group PR, split out because both files are\nprotected.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* chore(deps): split Microsoft.NET.Test.Sdk by TFM slot, 18.12.0 on net8.0+\n\nTakes the Test.Sdk bump from Dependabot #881 on the net8.0+ slot and the\nnet10.0-only DocExamples / Fuzz projects. The net462-net7.0 slots stay on\n17.13.0, now pinned exactly: 18.12.0 fails the build there\n(\"Microsoft.NET.Test.Sdk doesn't support net5.0\").\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-29T00:22:28Z",
+          "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/2f7d1a4deebc8c248772f14e6223a1d5c458bb5a"
+        },
+        "date": 1795933164553,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
