@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-07
+
+### Added
+
+- The `net8.0` and `net10.0` assets are marked trimmable and Native-AOT compatible (`IsTrimmable` / `IsAotCompatible`), so trimmed and AOT-published apps use the package without trim warnings. (#828)
+- Ship a `net11.0` build of the package and run the unit tests on .NET 11. (#819)
+
+### Fixed
+
+- The `net462` and `netstandard2.0` assets now declare every parameter `T?`, the same nullable annotations the `net8.0` and `net10.0` assets already had, so nullable-enabled consumers get the same flow analysis on every target framework. (#730)
+- The NuGet package no longer asks you to accept its MIT licence when you install it. (#790)
+
+### Documentation
+
+- Every public method now has a compiled `<example>` in its XML documentation, shown in IntelliSense and on the API site. (#831)
+
+### Internal
+
+- The hand-written AOT smoke console app is gone; the Native AOT check now runs the whole unit suite through `Tests.Aot` instead. (#158)
+- Multi-target projects no longer use implicit or global usings; every source file declares the `using` directives it needs on every target framework. (#695)
+- The package takes its authors, copyright line and repository type from the shared `Directory.Build.props`, and every project builds with its `latestMajor` language version instead of a per-project `latest` override. (#731)
+- The public API is now tracked in `PublicAPI.Shipped.txt` / `PublicAPI.Unshipped.txt`, and packing fails on a binary-breaking change against the last published version (0.3.0). (#827)
+
 ## [0.3.0] - 2026-05-30
 
 ### Added
@@ -62,6 +85,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `NotEqual` extension method family across `net462`,
   `netstandard2.0`, `net8.0`, and `net10.0`.
 
-[Unreleased]: https://github.com/Chris-Wolfgang/IEquatable-Extensions/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/Chris-Wolfgang/IEquatable-Extensions/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/Chris-Wolfgang/IEquatable-Extensions/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/Chris-Wolfgang/IEquatable-Extensions/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/Chris-Wolfgang/IEquatable-Extensions/releases/tag/v0.2.0
