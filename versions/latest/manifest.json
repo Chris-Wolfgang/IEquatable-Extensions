@@ -1,4 +1,5 @@
 {
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
   "source_base_path": "D:/a/IEquatable-Extensions/IEquatable-Extensions/docfx_project",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -22,7 +23,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Wolfgang.Extensions.IEquatable.IEquatableExtensions",
-      "Summary": "<p sourcefile=\"api/Wolfgang.Extensions.IEquatable.IEquatableExtensions.yml\" sourcestartlinenumber=\"1\">A collection of extension methods for types that implement IEquatable{T}.</p>\n"
+      "Summary": "<p sourcefile=\"api/Wolfgang.Extensions.IEquatable.IEquatableExtensions.yml\" sourcestartlinenumber=\"1\">A collection of extension methods for types that implement <xref href=\"System.IEquatable%601\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",

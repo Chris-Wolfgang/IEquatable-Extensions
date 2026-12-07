@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/introduction.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/introduction.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -82,15 +82,15 @@
 <ul>
 <li><strong>IsInSet</strong>: Check if a value matches any of a set of values</li>
 <li><strong>IsNotInSet</strong>: Check if a value doesn't match any of a set of values</li>
-<li><strong>NotEqual</strong>: Null-safe inequality comparison</li>
+<li><strong>NotEqual</strong>: A fluent <code>!Equals(item, other)</code></li>
 </ul>
 <p>These extension methods help reduce boilerplate code and make your equality checks more readable and maintainable.</p>
 <h2 id="key-features">Key Features</h2>
 <ul>
 <li>🚀 <strong>Simple API</strong>: Easy-to-use extension methods that work with any type</li>
-<li>⚡ <strong>High Performance</strong>: Minimal overhead with optimized implementations</li>
+<li>⚡ <strong>Small</strong>: thin wrappers over <code>object.Equals</code> and <code>Contains</code>; the collection overloads do not allocate, and the one, two and three item overloads box value-type arguments</li>
 <li>📦 <strong>Lightweight</strong>: Single file library with no external dependencies</li>
-<li>🔒 <strong>Null-safe</strong>: Built-in null handling in extension methods</li>
+<li>🔒 <strong>Null-tolerant items</strong>: a null item or null set element is compared like any other value; only a null <em>set</em> throws <code>ArgumentNullException</code></li>
 <li>✅ <strong>Well Tested</strong>: Comprehensive test coverage ensuring reliability</li>
 </ul>
 <h2 id="use-cases">Use Cases</h2>
@@ -113,7 +113,7 @@
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/introduction.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

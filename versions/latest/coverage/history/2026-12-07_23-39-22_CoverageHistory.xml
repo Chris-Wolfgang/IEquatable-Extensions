@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<coverage version="1.0" date="2026-12-07_23-39-22" tag="">
+  <assembly name="Wolfgang.Extensions.IEquatable">
+    <class name="Wolfgang.Extensions.IEquatable.IEquatableExtensions" coveredlines="19" coverablelines="19" totallines="328" coveredbranches="12" totalbranches="12" coveredcodeelements="13" fullcoveredcodeelements="13" totalcodeelements="13" />
+  </assembly>
+  <assembly name="Wolfgang.Extensions.IEquatable.Tests.DocExamples">
+    <class name="Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExample" coveredlines="23" coverablelines="23" totallines="335" coveredbranches="2" totalbranches="4" coveredcodeelements="8" fullcoveredcodeelements="8" totalcodeelements="8" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleCompiler" coveredlines="57" coverablelines="57" totallines="335" coveredbranches="19" totalbranches="24" coveredcodeelements="3" fullcoveredcodeelements="3" totalcodeelements="3" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleInfrastructureTests" coveredlines="18" coverablelines="18" totallines="47" coveredbranches="0" totalbranches="0" coveredcodeelements="2" fullcoveredcodeelements="2" totalcodeelements="2" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleRotTests" coveredlines="18" coverablelines="18" totallines="335" coveredbranches="0" totalbranches="0" coveredcodeelements="3" fullcoveredcodeelements="3" totalcodeelements="3" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleSource" coveredlines="55" coverablelines="55" totallines="335" coveredbranches="29" totalbranches="32" coveredcodeelements="3" fullcoveredcodeelements="3" totalcodeelements="3" />
+  </assembly>
+  <assembly name="Wolfgang.Extensions.IEquatable.Tests.Fuzz">
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Fuzz.FuzzPropertyAttribute" coveredlines="6" coverablelines="6" totallines="36" coveredbranches="4" totalbranches="4" coveredcodeelements="2" fullcoveredcodeelements="2" totalcodeelements="2" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Fuzz.FuzzPropertyAttributeTests" coveredlines="8" coverablelines="8" totallines="29" coveredbranches="0" totalbranches="0" coveredcodeelements="2" fullcoveredcodeelements="2" totalcodeelements="2" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Fuzz.IEquatableExtensionsProperties" coveredlines="36" coverablelines="36" totallines="137" coveredbranches="43" totalbranches="58" coveredcodeelements="12" fullcoveredcodeelements="12" totalcodeelements="12" />
+  </assembly>
+  <assembly name="Wolfgang.Extensions.IEquatable.Tests.Unit">
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.ConcurrencyTests/BarrierWorker" coveredlines="64" coverablelines="64" totallines="161" coveredbranches="12" totalbranches="12" coveredcodeelements="8" fullcoveredcodeelements="8" totalcodeelements="8" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.CultureInvarianceTests" coveredlines="86" coverablelines="86" totallines="201" coveredbranches="10" totalbranches="10" coveredcodeelements="9" fullcoveredcodeelements="9" totalcodeelements="9" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IEquatableTestClass" coveredlines="13" coverablelines="13" totallines="44" coveredbranches="10" totalbranches="10" coveredcodeelements="5" fullcoveredcodeelements="5" totalcodeelements="5" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IEquatableTestClassTests" coveredlines="28" coverablelines="28" totallines="104" coveredbranches="0" totalbranches="0" coveredcodeelements="9" fullcoveredcodeelements="9" totalcodeelements="9" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_ICollection" coveredlines="161" coverablelines="161" totallines="391" coveredbranches="0" totalbranches="0" coveredcodeelements="34" fullcoveredcodeelements="34" totalcodeelements="34" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_IEnumerable" coveredlines="164" coverablelines="164" totallines="403" coveredbranches="2" totalbranches="2" coveredcodeelements="35" fullcoveredcodeelements="35" totalcodeelements="35" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_ParamsArray" coveredlines="128" coverablelines="128" totallines="358" coveredbranches="0" totalbranches="0" coveredcodeelements="34" fullcoveredcodeelements="34" totalcodeelements="34" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1" coveredlines="96" coverablelines="96" totallines="260" coveredbranches="0" totalbranches="0" coveredcodeelements="24" fullcoveredcodeelements="24" totalcodeelements="24" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1_T2" coveredlines="150" coverablelines="150" totallines="350" coveredbranches="0" totalbranches="0" coveredcodeelements="30" fullcoveredcodeelements="30" totalcodeelements="30" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1_T2_T3" coveredlines="228" coverablelines="228" totallines="473" coveredbranches="0" totalbranches="0" coveredcodeelements="38" fullcoveredcodeelements="38" totalcodeelements="38" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_ICollection" coveredlines="161" coverablelines="161" totallines="391" coveredbranches="0" totalbranches="0" coveredcodeelements="34" fullcoveredcodeelements="34" totalcodeelements="34" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_IEnumerable" coveredlines="164" coverablelines="164" totallines="403" coveredbranches="2" totalbranches="2" coveredcodeelements="35" fullcoveredcodeelements="35" totalcodeelements="35" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_ParamsArray" coveredlines="128" coverablelines="128" totallines="358" coveredbranches="0" totalbranches="0" coveredcodeelements="34" fullcoveredcodeelements="34" totalcodeelements="34" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1" coveredlines="96" coverablelines="96" totallines="260" coveredbranches="0" totalbranches="0" coveredcodeelements="24" fullcoveredcodeelements="24" totalcodeelements="24" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1_T2" coveredlines="150" coverablelines="150" totallines="350" coveredbranches="0" totalbranches="0" coveredcodeelements="30" fullcoveredcodeelements="30" totalcodeelements="30" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1_T2_T3" coveredlines="228" coverablelines="228" totallines="475" coveredbranches="0" totalbranches="0" coveredcodeelements="38" fullcoveredcodeelements="38" totalcodeelements="38" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.NotEqual" coveredlines="68" coverablelines="68" totallines="186" coveredbranches="0" totalbranches="0" coveredcodeelements="17" fullcoveredcodeelements="17" totalcodeelements="17" />
+    <class name="Wolfgang.Extensions.IEquatable.Tests.Unit.ZeroAllocationTests" coveredlines="40" coverablelines="40" totallines="165" coveredbranches="14" totalbranches="24" coveredcodeelements="12" fullcoveredcodeelements="12" totalcodeelements="12" />
+  </assembly>
+</coverage>

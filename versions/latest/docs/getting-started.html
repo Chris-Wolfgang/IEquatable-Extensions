@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/getting-started.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/getting-started.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -84,8 +84,8 @@
 <pre><code class="lang-bash">dotnet add package Wolfgang.Extensions.IEquatable
 </code></pre>
 <h3 id="package-reference">Package Reference</h3>
-<p>Alternatively, add the following to your <code>.csproj</code> file (replace <code>1.0.0</code> with the latest version):</p>
-<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;1.0.0&quot; /&gt;
+<p>Alternatively, add the following to your <code>.csproj</code> file (0.3.0 is the latest version at the time of writing):</p>
+<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;0.3.0&quot; /&gt;
 </code></pre>
 <blockquote>
 <p><strong>Note</strong>: Check <a href="https://www.nuget.org/packages/Wolfgang.Extensions.IEquatable/">NuGet.org</a> for the latest stable version.</p>
@@ -149,15 +149,15 @@ if (status.IsNotInSet(&quot;active&quot;, &quot;pending&quot;, &quot;approved&qu
 }
 </code></pre>
 <h3 id="notequal-extension-method">NotEqual Extension Method</h3>
-<p>Null-safe inequality comparison:</p>
+<p>A fluent <code>!Equals(item, other)</code>:</p>
 <pre><code class="lang-csharp">string value1 = &quot;hello&quot;;
 string value2 = &quot;world&quot;;
 string? value3 = null;
 
 bool different = value1.NotEqual(value2);   // true
-bool differentFromNull = value1.NotEqual(value3);  // true (null-safe)
+bool differentFromNull = value1.NotEqual(value3);  // true
 </code></pre>
-<p>The NotEqual method handles null references safely, avoiding NullReferenceExceptions.</p>
+<p><code>NotEqual</code> has the same null semantics as <code>!Equals(a, b)</code> and <code>!=</code>: two nulls are equal, a null and a value are not, and none of them throw.</p>
 <h2 id="common-patterns">Common Patterns</h2>
 <h3 id="validating-input-against-allowed-values">Validating Input Against Allowed Values</h3>
 <pre><code class="lang-csharp">public void SetStatus(string status)
@@ -234,7 +234,7 @@ item.IsInSet(hashSet)
 <li>.NET 8.0</li>
 <li>.NET 10.0</li>
 </ul>
-<p>The library uses conditional compilation to provide nullable reference type support on .NET 5.0 and later (when running on compatible runtimes through .NET Standard 2.0 compatibility).</p>
+<p>Nullable annotations: up to and including 0.3.0, only the <code>net8.0</code> and <code>net10.0</code> assets declare the parameters <code>T?</code>. A consumer on .NET 5, 6 or 7 binds to the <code>netstandard2.0</code> asset and gets no annotations. Later releases declare <code>T?</code> in every asset.</p>
 <h2 id="next-steps">Next Steps</h2>
 <ul>
 <li>Review the <a href="setup.html">Setup</a> guide for advanced configuration options</li>
@@ -251,7 +251,7 @@ item.IsInSet(hashSet)
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/getting-started.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/getting-started.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

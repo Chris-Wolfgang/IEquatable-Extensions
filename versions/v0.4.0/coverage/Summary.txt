@@ -1,0 +1,55 @@
+Summary
+  Generated on: 12/7/2026 - 11:39:22 PM
+  Coverage date: 12/7/2026 - 11:39:18 PM - 12/7/2026 - 11:39:20 PM
+  Parser: MultiReport (3x Cobertura)
+  Assemblies: 4
+  Classes: 27
+  Files: 24
+  Line coverage: 100%
+  Covered lines: 2393
+  Uncovered lines: 0
+  Coverable lines: 2393
+  Total lines: 6245
+  Branch coverage: 81.9% (159 of 194)
+  Covered branches: 159
+  Total branches: 194
+  Method coverage: 100% (498 of 498)
+  Full method coverage: 100% (498 of 498)
+  Covered methods: 498
+  Fully covered methods: 498
+  Total methods: 498
+
+Wolfgang.Extensions.IEquatable                                                      100%
+  Wolfgang.Extensions.IEquatable.IEquatableExtensions                               100%
+
+Wolfgang.Extensions.IEquatable.Tests.DocExamples                                    100%
+  Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExample                       100%
+  Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleCompiler               100%
+  Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleInfrastructureTests    100%
+  Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleRotTests               100%
+  Wolfgang.Extensions.IEquatable.Tests.DocExamples.DocExampleSource                 100%
+
+Wolfgang.Extensions.IEquatable.Tests.Fuzz                                           100%
+  Wolfgang.Extensions.IEquatable.Tests.Fuzz.FuzzPropertyAttribute                   100%
+  Wolfgang.Extensions.IEquatable.Tests.Fuzz.FuzzPropertyAttributeTests              100%
+  Wolfgang.Extensions.IEquatable.Tests.Fuzz.IEquatableExtensionsProperties          100%
+
+Wolfgang.Extensions.IEquatable.Tests.Unit                                           100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.ConcurrencyTests                        100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.CultureInvarianceTests                  100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IEquatableTestClass                     100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IEquatableTestClassTests                100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_ICollection           100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_IEnumerable           100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_ParamsArray           100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1                    100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1_T2                 100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsInSet.IsInSet_T_T1_T2_T3              100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_ICollection     100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_IEnumerable     100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_ParamsArray     100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1              100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1_T2           100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.IsNotInSet.IsNotInSet_T_T1_T2_T3        100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.NotEqual                                100%
+  Wolfgang.Extensions.IEquatable.Tests.Unit.ZeroAllocationTests                     100%

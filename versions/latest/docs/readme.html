@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/readme.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/readme.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -73,9 +73,12 @@
         <article data-uid="">
 <h1 id="wolfgangextensionsiequatable">Wolfgang.Extensions.IEquatable</h1>
 
-<p><a href="https://www.nuget.org/packages/Wolfgang.Extensions.IEquatable/"><img src="https://img.shields.io/nuget/v/Wolfgang.Extensions.IEquatable.svg" alt="NuGet"></a>
-<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-<a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/actions"><img src="https://github.com/Chris-Wolfgang/IEquatable-Extensions/actions/workflows/pr.yaml/badge.svg" alt="Build Status"></a></p>
+<p><a href="https://www.nuget.org/packages/Wolfgang.Extensions.IEquatable"><img src="https://img.shields.io/nuget/v/Wolfgang.Extensions.IEquatable.svg?logo=nuget&amp;label=NuGet" alt="NuGet"></a>
+<a href="https://www.nuget.org/packages/Wolfgang.Extensions.IEquatable"><img src="https://img.shields.io/nuget/dt/Wolfgang.Extensions.IEquatable.svg?logo=nuget&amp;label=downloads" alt="NuGet downloads"></a>
+<a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/actions/workflows/pr.yaml"><img src="https://img.shields.io/github/actions/workflow/status/Chris-Wolfgang/IEquatable-Extensions/pr.yaml?branch=main&amp;label=PR%20build&amp;logo=github" alt="PR build"></a>
+<a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/actions/workflows/release.yaml"><img src="https://img.shields.io/github/actions/workflow/status/Chris-Wolfgang/IEquatable-Extensions/release.yaml?label=release&amp;logo=github" alt="Release"></a>
+<a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+<a href="https://scorecard.dev/viewer/?uri=github.com/Chris-Wolfgang/IEquatable-Extensions"><img src="https://api.scorecard.dev/projects/github.com/Chris-Wolfgang/IEquatable-Extensions/badge" alt="OpenSSF Scorecard"></a></p>
 <p>A lightweight .NET library that provides extension methods to simplify common equality comparison patterns.</p>
 <h2 id="-why-wolfgangextensionsiequatable">🌟 Why Wolfgang.Extensions.IEquatable?</h2>
 <p>Writing clean, readable equality comparisons often involves repetitive boilerplate code. This library eliminates that repetition with simple, expressive extension methods.</p>
@@ -83,14 +86,13 @@
 <ul>
 <li>❌ <strong>Verbose OR Chains</strong>: <code>if (x == a || x == b || x == c || x == d)</code></li>
 <li>❌ <strong>Verbose AND Chains</strong>: <code>if (x != a &amp;&amp; x != b &amp;&amp; x != c &amp;&amp; x != d)</code></li>
-<li>❌ <strong>Null Reference Errors</strong>: Forgetting null checks in inequality comparisons</li>
 <li>❌ <strong>Readability</strong>: Hard to parse complex conditional logic at a glance</li>
 </ul>
 <h3 id="our-solution">Our Solution</h3>
 <ul>
 <li>✅ <strong>IsInSet</strong>: Check if a value matches any of a set of values</li>
 <li>✅ <strong>IsNotInSet</strong>: Check if a value doesn't match any of a set of values</li>
-<li>✅ <strong>NotEqual</strong>: Null-safe inequality comparison</li>
+<li>✅ <strong>NotEqual</strong>: A fluent <code>!Equals(item, other)</code>, so a chain of comparisons reads left to right</li>
 </ul>
 <h2 id="-installation">📦 Installation</h2>
 <p>Choose your preferred installation method:</p>
@@ -101,7 +103,7 @@
 <pre><code class="lang-bash">dotnet add package Wolfgang.Extensions.IEquatable
 </code></pre>
 <h3 id="packagereference">PackageReference</h3>
-<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;1.0.0&quot; /&gt;
+<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;0.3.0&quot; /&gt;
 </code></pre>
 <blockquote>
 <p><strong>Note</strong>: Replace with the specific version you need. Check <a href="https://www.nuget.org/packages/Wolfgang.Extensions.IEquatable/">NuGet.org</a> for available versions.</p>
@@ -116,7 +118,7 @@
 </ul>
 <p><strong>Language Version:</strong></p>
 <ul>
-<li>C# 7.3 or higher</li>
+<li>C# 7.3 or higher in the consuming project (the library itself is built with the newest C# version the .NET SDK supports)</li>
 </ul>
 <p>The library is designed to work across a wide range of .NET platforms, making it suitable for both legacy and modern applications.</p>
 <h2 id="-quick-start">🚀 Quick Start</h2>
@@ -153,13 +155,13 @@ if (role.IsNotInSet(&quot;admin&quot;, &quot;moderator&quot;, &quot;owner&quot;)
 <h3 id="example-3-notequal">Example 3: NotEqual</h3>
 <pre><code class="lang-csharp">using Wolfgang.Extensions.IEquatable;
 
-// Null-safe inequality check
+// Inequality check: the same semantics as !Equals(value1, value2)
 string? value1 = GetValue();
 string? value2 = GetOtherValue();
 
 if (value1.NotEqual(value2))
 {
-    // Values are different (handles null safely)
+    // Values are different (null and null are equal; null and a value are not)
 }
 </code></pre>
 <h2 id="-key-features">🎯 Key Features</h2>
@@ -173,12 +175,11 @@ if (value1.NotEqual(value2))
 <h3 id="isnotinset-extension-methods">IsNotInSet Extension Methods</h3>
 <p>Check if a value doesn't match any value in a set. Same overloads as IsInSet.</p>
 <h3 id="notequal-extension-method">NotEqual Extension Method</h3>
-<p>Null-safe inequality comparison with proper reference equality checks.</p>
+<p>A fluent <code>!Equals(item, other)</code>. It has the same null semantics as <code>static object.Equals</code>: two nulls are equal, null and a value are not, and nothing throws on null.</p>
 <h3 id="performance">Performance</h3>
 <ul>
-<li>Minimal overhead with optimized implementations</li>
-<li>No allocations for simple value comparisons</li>
-<li>Efficient null checking</li>
+<li>The one, two and three item overloads and <code>NotEqual</code> call <code>static object.Equals(object, object)</code>, which <strong>boxes value-type arguments</strong> (an allocation per call for <code>int</code>, <code>DateTime</code>, and so on). Reference types do not allocate.</li>
+<li>The collection overloads use <code>ICollection&lt;T&gt;.Contains</code> / <code>Enumerable.Contains</code>, which go through <code>EqualityComparer&lt;T&gt;.Default</code> and do not box; a <code>HashSet&lt;T&gt;</code> gives an O(1) lookup.</li>
 </ul>
 <h2 id="-documentation">📚 Documentation</h2>
 <ul>
@@ -197,7 +198,7 @@ if (value1.NotEqual(value2))
 └── docs/                  # Documentation
 </code></pre>
 <h2 id="-contributing">🤝 Contributing</h2>
-<p>Contributions are welcome! Please read our <a href="../../CONTRIBUTING.md">Contributing Guide</a> before submitting pull requests.</p>
+<p>Contributions are welcome! Please read our <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/CONTRIBUTING.md">Contributing Guide</a> before submitting pull requests.</p>
 <h3 id="how-to-contribute">How to Contribute</h3>
 <ol>
 <li>Fork the repository</li>
@@ -207,7 +208,7 @@ if (value1.NotEqual(value2))
 <li>Open a Pull Request</li>
 </ol>
 <h2 id="-license">📝 License</h2>
-<p>This project is licensed under the MIT License - see the <a href="../../LICENSE">LICENSE</a> file for details.</p>
+<p>This project is licensed under the MIT License - see the <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/LICENSE">LICENSE</a> file for details.</p>
 <h2 id="-acknowledgments">🙏 Acknowledgments</h2>
 <ul>
 <li>Inspired by common patterns in the .NET ecosystem</li>
@@ -234,7 +235,7 @@ if (value1.NotEqual(value2))
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/readme.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/readme.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>

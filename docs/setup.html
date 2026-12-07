@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/setup.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/setup.md/#L1">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -90,7 +90,7 @@
 <h3 id="minimum-requirements">Minimum Requirements</h3>
 <ul>
 <li><strong>.NET</strong>: .NET Framework 4.6.2 or higher, .NET Standard 2.0, .NET 8.0, or .NET 10.0</li>
-<li><strong>C# Version</strong>: 7.3 or higher</li>
+<li><strong>C# Version</strong>: 7.3 or higher in the consuming project (the library itself is built with the newest C# version the .NET SDK supports)</li>
 <li><strong>IDE</strong>: Visual Studio 2017 or higher, Visual Studio Code, or JetBrains Rider</li>
 </ul>
 <h3 id="optional-tools">Optional Tools</h3>
@@ -178,13 +178,16 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - name: Setup .NET
-      uses: actions/setup-dotnet@v4
+    # Pin actions to a full commit SHA (as this repository does) rather than a moving tag.
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       with:
-        dotnet-version: | 
-          6.0.x
+        persist-credentials: false
+    - name: Setup .NET
+      uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68  # v6.0.0
+      with:
+        dotnet-version: |
           8.0.x
+          10.0.x
     - name: Restore dependencies
       run: dotnet restore
     - name: Build
@@ -233,7 +236,7 @@ steps:
 <h3 id="package-reference-options">Package Reference Options</h3>
 <h4 id="version-pinning">Version Pinning</h4>
 <p>For production applications, pin to a specific version:</p>
-<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;1.0.0&quot; /&gt;
+<pre><code class="lang-xml">&lt;PackageReference Include=&quot;Wolfgang.Extensions.IEquatable&quot; Version=&quot;0.3.0&quot; /&gt;
 </code></pre>
 <h4 id="floating-versions">Floating Versions</h4>
 <p>For development or when you want automatic updates (use with caution in production):</p>
@@ -331,7 +334,7 @@ dotnet build
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/main/docfx_project/docs/setup.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/Chris-Wolfgang/IEquatable-Extensions/blob/v0.4.0/docfx_project/docs/setup.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>
