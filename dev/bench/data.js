@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796665161173,
+  "lastUpdate": 1796700689732,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEquatable-Extensions",
   "entries": {
     "BenchmarkDotNet": [
@@ -1170,6 +1170,96 @@ window.BENCHMARK_DATA = {
             "value": 18.006778677304585,
             "unit": "ns",
             "range": "± 0.10898243259824485"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5c080bcfed35a250a22f7cdb89e2632661e4db40",
+          "message": "chore(pack): advance PackageValidation baseline to 0.4.0 (#894)\n\nThe release is on nuget.org, so the next release validates its API surface\nagainst what actually shipped.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-07T22:24:05-05:00",
+          "tree_id": "dcc6a639c541fd2daecb9d2d9f8a616f305cfdec",
+          "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/5c080bcfed35a250a22f7cdb89e2632661e4db40"
+        },
+        "date": 1796700687350,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_1",
+            "value": 26.78086257974307,
+            "unit": "ns",
+            "range": "± 0.11452542953149433"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_2",
+            "value": 52.13804920514425,
+            "unit": "ns",
+            "range": "± 0.4700689832089785"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_3",
+            "value": 77.73926991224289,
+            "unit": "ns",
+            "range": "± 0.10202632331016577"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_ParamsArray",
+            "value": 4.317336159447829,
+            "unit": "ns",
+            "range": "± 0.1694268183599453"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_IEnumerable_FromList",
+            "value": 5.240825707713763,
+            "unit": "ns",
+            "range": "± 0.3642529264805196"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_IEnumerable_Iterator",
+            "value": 26.23010364174843,
+            "unit": "ns",
+            "range": "± 0.22561415827610964"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_ICollection_List",
+            "value": 5.305764963229497,
+            "unit": "ns",
+            "range": "± 0.18856206962801733"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsInSet_ICollection_HashSet",
+            "value": 2.7202807317177453,
+            "unit": "ns",
+            "range": "± 0.00480088210639403"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsNotInSet_1",
+            "value": 26.64334323008855,
+            "unit": "ns",
+            "range": "± 0.18719040827513164"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.IsNotInSet_ParamsArray",
+            "value": 4.887922339141369,
+            "unit": "ns",
+            "range": "± 0.48394212167975564"
+          },
+          {
+            "name": "Wolfgang.Extensions.IEquatable.Benchmarks.IEquatableExtensionsBenchmarks.NotEqual",
+            "value": 27.012898325920105,
+            "unit": "ns",
+            "range": "± 0.19975141294897095"
           }
         ]
       }
