@@ -199,8 +199,9 @@ dotnet build -c Release
 dotnet test  -c Release --no-build
 ```
 
-Requires the .NET 11.0 SDK (or newer, pinned by `global.json`) — earlier SDKs
-cannot build the `net11.0` target. The tests run against every framework the source supports.
+Building this repository requires the .NET 11.0 SDK (or newer, pinned by `global.json`).
+That is a build-tool requirement only: your own project can target any framework the
+package ships for. The tests run against every framework the source supports.
 
 ---
 
