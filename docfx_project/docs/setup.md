@@ -281,11 +281,11 @@ If your library needs to target multiple frameworks:
 
 ```xml
 <PropertyGroup>
-  <TargetFrameworks>net462;netstandard2.0;net8.0;net10.0</TargetFrameworks>
+  <TargetFrameworks>net462;netstandard2.0;net8.0;net10.0;net11.0</TargetFrameworks>
 </PropertyGroup>
 ```
 
-> **Note**: The library supports .NET Framework 4.6.2, .NET Standard 2.0, .NET 8.0, and .NET 10.0.
+> **Note**: The library supports .NET Framework 4.6.2, .NET Standard 2.0, .NET 8.0, .NET 10.0, and .NET 11.0.
 
 ### Integration with Dependency Injection
 

@@ -15,9 +15,9 @@ collection overloads use `Enumerable.Contains` / `ICollection<T>.Contains`, whic
 `EqualityComparer<T>.Default`. The collection overloads throw `ArgumentNullException` (parameter `set`) for a null set.
 
 - **License:** MIT (`LICENSE`, `<PackageLicenseExpression>MIT</PackageLicenseExpression>`).
-- **Library targets:** `net462;netstandard2.0;net8.0;net10.0`.
+- **Library targets:** `net462;netstandard2.0;net8.0;net10.0;net11.0`.
 - **Test targets:** `net462;net472;net48;net481;net5.0;net6.0;net7.0;net8.0;net9.0;net10.0`.
-- **SDK:** .NET 10 (the CI tools in `.config/dotnet-tools.json` are restored with `dotnet tool restore`; nothing is installed globally).
+- **SDK:** .NET 11, pinned by `global.json`; a build-tool requirement only, consumers can target any shipped framework (the CI tools in `.config/dotnet-tools.json` are restored with `dotnet tool restore`; nothing is installed globally).
 
 ## Layout
 
