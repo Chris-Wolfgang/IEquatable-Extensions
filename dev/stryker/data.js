@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797142915568,
+  "lastUpdate": 1797747441586,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEquatable-Extensions",
   "entries": {
     "Mutation score": [
@@ -291,6 +291,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/992672ca4966e5226b267988bdfec3d5367ca14d"
         },
         "date": 1797142901006,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEquatable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "d4650a7d6bdc034072a9dc85f7cb5f5e9bf2243f",
+          "message": "docs(review): add the review flow map (#898)\n\nAreas, invariants and end-to-end flows that the thorough code review uses for this repository.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-16T03:51:23Z",
+          "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/d4650a7d6bdc034072a9dc85f7cb5f5e9bf2243f"
+        },
+        "date": 1797747436031,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
