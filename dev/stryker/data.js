@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797747441586,
+  "lastUpdate": 1798352198701,
   "repoUrl": "https://github.com/Chris-Wolfgang/IEquatable-Extensions",
   "entries": {
     "Mutation score": [
@@ -318,6 +318,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/d4650a7d6bdc034072a9dc85f7cb5f5e9bf2243f"
         },
         "date": 1797747436031,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score (tests/Wolfgang.Extensions.IEquatable.Tests.Unit)",
+            "value": 100,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "cb4245bbfca96e9dcc5ad4babead981e184ca3ad",
+          "message": "Bump the dotnet-dependencies group with 2 updates (#939)\n\nBumps dotnet-reportgenerator-globaltool from 5.6.3 to 5.6.4\nBumps Meziantou.Analyzer from 3.0.357 to 3.0.362\n\n---\nupdated-dependencies:\n- dependency-name: dotnet-reportgenerator-globaltool\n  dependency-version: 5.6.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-dependencies\n- dependency-name: Meziantou.Analyzer\n  dependency-version: 3.0.362\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: dotnet-dependencies\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-25T18:03:41Z",
+          "url": "https://github.com/Chris-Wolfgang/IEquatable-Extensions/commit/cb4245bbfca96e9dcc5ad4babead981e184ca3ad"
+        },
+        "date": 1798352194279,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
